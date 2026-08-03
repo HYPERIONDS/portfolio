@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8">
+    <title>Resume | Devansh Sarwadia</title>
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0" />
+    <meta name="author" content="Devansh Sarwadia" />
+    <meta name="description" content="Devansh Sarwadia — Resume. Backend Developer & Python Engineer." />
+
+    <link rel="shortcut icon" href="assets/icons/computer-3.png" type="image/png">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="assets/win95.css">
+    <style>
+        .resume-viewer {
+            width: 100%;
+            height: 75vh;
+            min-height: 500px;
+            border: 2px inset #fff;
+            background: #808080;
+        }
+        .resume-toolbar .btn {
+            margin-right: 6px;
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body class="bg-cloud">
+
+<nav class="navbar navbar-expand-lg navbar-light navbar-95">
+    <a class="navbar-brand" href="index.html">
+        <img src="assets/icons/computer-3.png" alt=""> Devansh.exe
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Portfolio</a></li>
+            <li class="nav-item active"><a class="nav-link" href="resume.html">Resume <span class="sr-only">(current)</span></a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="pricing-header px-3 py-3 pt-md-4 pb-md-3 mx-auto text-center">
+    <h1 class="display-4"><img src="assets/icons/notepad_file-0.png" class="icon-16-4" alt=""> Resume.txt</h1>
+    <p class="lead">Devansh_Sarwadia_Resume.pdf</p>
+</div>
+
+<div class="container mb-5">
+    <div class="card">
+        <div class="card-header">
+            <h4 class="my-0 font-weight-normal"><img src="assets/icons/document-0.png" class="icon-16" alt=""> Document Viewer</h4>
+        </div>
+        <div class="card-body">
+            <div class="resume-toolbar mb-3">
+                <a href="assets/Devansh_Sarwadia_Resume.pdf" target="_blank" rel="noopener" class="btn btn-primary">
+                    <img src="assets/icons/search_web-1.png" class="icon-16" alt=""> Open in New Tab
+                </a>
+                <a href="assets/Devansh_Sarwadia_Resume.pdf" download="Devansh_Sarwadia_Resume.pdf" class="btn btn-secondary">
+                    <img src="assets/icons/floppy_drive_3_5-0.png" class="icon-16" alt=""> Download PDF
+                </a>
+                <a href="index.html" class="btn btn-secondary">
+                    <img src="assets/icons/computer-3.png" class="icon-16" alt=""> Back to Portfolio
+                </a>
+            </div>
+            <iframe
+                class="resume-viewer"
+                src="assets/Devansh_Sarwadia_Resume.pdf"
+                title="Devansh Sarwadia Resume"
+                type="application/pdf">
+            </iframe>
+            <p class="mt-3 mb-0 text-muted small">
+                PDF not showing? <a href="assets/Devansh_Sarwadia_Resume.pdf" target="_blank" rel="noopener">Open the resume directly</a> or download it above.
+            </p>
+        </div>
+    </div>
+</div>
+
+<footer class="taskbar">
+    <div class="row" style="margin-right: 0px;">
+        <div class="col-8">
+            <a href="index.html" class="btn start-button"><img src="assets/icons/computer-3.png" class="icon-16" alt=""> Portfolio</a>
+            <a href="assets/Devansh_Sarwadia_Resume.pdf" target="_blank" rel="noopener" class="btn start-button"><img src="assets/icons/notepad_file-0.png" class="icon-16" alt=""> View PDF</a>
+            <a href="assets/Devansh_Sarwadia_Resume.pdf" download="Devansh_Sarwadia_Resume.pdf" class="btn start-button"><img src="assets/icons/floppy_drive_3_5-0.png" class="icon-16" alt=""> Download</a>
+        </div>
+        <div class="col-4 time" id="taskbar-clock">Devansh Sarwadia</div>
+    </div>
+</footer>
+
+<script>
+    function updateClock() {
+        const now = new Date();
+        const hours = now.getHours();
+        const minutes = String(now.getMinutes()).padStart(2, '0');
+        const ampm = hours >= 12 ? 'PM' : 'AM';
+        const h12 = hours % 12 || 12;
+        document.getElementById('taskbar-clock').textContent = h12 + ':' + minutes + ' ' + ampm;
+    }
+    updateClock();
+    setInterval(updateClock, 30000);
+</script>
+</body>
+</html>
