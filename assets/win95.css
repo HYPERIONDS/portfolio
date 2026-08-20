@@ -622,3 +622,190 @@ TABLES
     vertical-align: top;
     border-top: 1px solid #c0c0c0;
 }
+
+/* Portfolio-specific Windows 95 refinements */
+html {
+    scroll-padding-top: 54px;
+}
+body.bg-cloud {
+    background: #008080;
+    color: #000;
+    padding-bottom: 42px;
+}
+a:focus,
+button:focus {
+    outline: 1px dotted #000 !important;
+    outline-offset: -4px;
+}
+.navbar-95 {
+    position: sticky;
+    top: 0;
+    z-index: 500;
+    min-height: 38px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    background: silver;
+    border-bottom: 2px outset #fff;
+    box-shadow: 0 2px 0 #000;
+}
+.navbar-95 .navbar-brand {
+    font-weight: 700;
+}
+.navbar-95 .nav-link {
+    padding: 4px 9px !important;
+    color: #000 !important;
+}
+.navbar-95 .nav-link:hover,
+.navbar-95 .nav-link:focus {
+    color: #fff !important;
+    background: #000080;
+}
+.card,
+.modal-content {
+    border-radius: 0;
+    box-shadow: 2px 2px 0 #000;
+}
+.card-header,
+.modal-header {
+    min-height: 26px;
+    padding: 3px 5px;
+    background: #000080 !important;
+    border-radius: 0 !important;
+    font-weight: 700;
+}
+.card-header h4,
+.modal-title {
+    font-size: 1rem;
+    font-weight: 700 !important;
+    line-height: 19px;
+}
+.card-body {
+    padding: 1rem;
+}
+.hero-window {
+    max-width: 860px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.window-titlebar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.window-controls {
+    display: flex;
+    gap: 3px;
+    margin-left: 8px;
+}
+.window-controls span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 18px;
+    color: #000;
+    background: silver;
+    border: 2px outset #fff;
+    font: 700 12px/1 Arial, sans-serif;
+}
+.hero-computer {
+    width: 64px;
+    height: 64px;
+    image-rendering: pixelated;
+}
+.hero-name {
+    margin: 0;
+    color: #000080;
+    font-size: clamp(2rem, 6vw, 3.4rem);
+    font-weight: 700;
+    letter-spacing: -.035em;
+}
+.hero-role {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+.win95-rule {
+    height: 2px;
+    margin: 1rem 0;
+    border: 0;
+    border-top: 1px solid #808080;
+    border-bottom: 1px solid #fff;
+}
+.hero-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+}
+.hero-actions .btn {
+    min-width: 105px;
+    padding: 4px 10px 6px;
+}
+.window-status {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 3px;
+    padding: 3px;
+    background: silver;
+    border-top: 1px solid #808080;
+}
+.window-status span {
+    padding: 2px 6px;
+    border: 1px inset #fff;
+    font-size: .78rem;
+}
+.project-card .card-body {
+    display: flex;
+    flex-direction: column;
+}
+.project-card .card-header h4 {
+    font-size: 1rem;
+}
+.project-card .btn {
+    margin-top: auto;
+    padding: 4px 8px 6px;
+}
+.skill-list p {
+    padding: 10px;
+    background: #fff;
+    border: 2px inset #d5d5d5;
+    line-height: 1.5;
+}
+.taskbar {
+    position: fixed;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    margin: 0;
+    min-height: 34px;
+    padding-top: 3px;
+}
+.taskbar .start-button {
+    padding: 2px 5px 3px;
+    font-weight: 700;
+}
+.taskbar .time {
+    padding: 3px 7px;
+    border: 1px inset #fff;
+}
+
+@media (max-width: 575.98px) {
+    .hero-name {
+        font-size: 2rem;
+    }
+    .hero-details {
+        display: grid;
+        gap: 7px;
+    }
+    .hero-actions {
+        text-align: left !important;
+    }
+    .hero-actions .btn {
+        margin-bottom: 4px;
+    }
+    .window-status {
+        grid-template-columns: 1fr;
+    }
+    .taskbar .start-button:nth-child(n+3) {
+        display: none;
+    }
+}
