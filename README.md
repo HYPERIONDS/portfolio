@@ -3,11 +3,11 @@
 
 A Windows 95-inspired personal portfolio built with Bootstrap and a retro desktop aesthetic.
 
-This project showcases my background, internship experience, featured builds, technical skills, leadership, and resume in a nostalgic, responsive interface.
+This project showcases my background, experience, projects, and resume in a nostalgic, interactive interface.
 
 ## About Me
 
-I am Devansh Sarwadia, a software developer focused on backend systems, APIs, databases, integrations, testing, and practical product implementation.
+I am Devansh Sarwadia, a backend-focused developer with a strong interest in Python, APIs, databases, and scalable cloud applications. I enjoy building reliable software systems, designing clean architecture, and turning practical engineering ideas into working products.
 
 ## Skills
 
@@ -16,12 +16,9 @@ I am Devansh Sarwadia, a software developer focused on backend systems, APIs, da
 - FastAPI
 - PostgreSQL
 - MongoDB
-- Redis
 - Docker
-- SQLAlchemy
 - REST APIs
-- JWT / RBAC
-- API testing and debugging
+- Backend Engineering
 
 ## Project Overview
 
@@ -31,8 +28,6 @@ This repository contains my portfolio website, including:
 - a resume viewer page
 - downloadable resume assets
 - a Windows-style retro UI experience
-- responsive desktop and mobile layouts
-- accessible navigation and reduced-motion support
 
 ## Run Locally
 
