@@ -1,7 +1,7 @@
 
 # Devansh Sarwadia | Portfolio
 
-A Windows 95-inspired personal portfolio built with Bootstrap and a retro desktop aesthetic.
+A Windows 95-inspired personal portfolio built with HTML, CSS, and a small vanilla JavaScript file. The cloud wallpaper, pixel icons, window borders, and taskbar keep the original desktop character.
 
 This project showcases my background, experience, projects, and resume in a nostalgic, interactive interface.
 
@@ -27,7 +27,9 @@ This repository contains my portfolio website, including:
 - a personal landing page
 - a resume viewer page
 - downloadable resume assets
-- a Windows-style retro UI experience
+- responsive project showcases and resume-aligned experience
+- a keyboard-accessible Start menu, contact shortcuts, and an on-demand music player
+- a Windows-style retro UI experience without external runtime dependencies
 
 ## Run Locally
 

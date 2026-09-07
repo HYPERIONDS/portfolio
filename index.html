@@ -1,384 +1,175 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Devansh Sarwadia | Software Developer</title>
-    <meta name="viewport" content="width=device-width, minimum-scale=1.0" />
-    <meta name="author" content="Devansh Sarwadia" />
-    <meta name="description" content="Devansh Sarwadia — software developer building Python backends, REST APIs, database-backed workflows, and third-party integrations." />
-    <meta property="og:title" content="Devansh Sarwadia | Software Developer" />
-    <meta property="og:description" content="Python, FastAPI, Flask, PostgreSQL, Redis, API testing, and technical implementation." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://devanshsarwadia.vercel.app/" />
-    <meta property="og:image" content="https://devanshsarwadia.vercel.app/assets/preview.png" />
-    <meta property="og:image:alt" content="Devansh Sarwadia portfolio preview card" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Devansh Sarwadia | Software Developer" />
-    <meta name="twitter:description" content="Python, FastAPI, Flask, PostgreSQL, Redis, API testing, and technical implementation." />
-    <meta name="twitter:image" content="https://devanshsarwadia.vercel.app/assets/preview.png" />
-
-    <link rel="shortcut icon" href="assets/icons/computer-3.png" type="image/png">
-
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
-    <link rel="stylesheet" type="text/css" href="assets/win95.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Devansh Sarwadia | Backend Developer &amp; Software Implementation</title>
+    <meta name="author" content="Devansh Sarwadia">
+    <meta name="description" content="Devansh Sarwadia builds Python backends, reliable APIs, and software integrations. Explore SeatSync, multilingual media workflows, and his Windows 95-inspired portfolio.">
+    <meta property="og:title" content="Devansh Sarwadia | Software Developer">
+    <meta property="og:description" content="Reliable backends. Thoughtful integrations. A little Windows 95 nostalgia.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://devanshsarwadia.vercel.app/">
+    <meta property="og:image" content="https://devanshsarwadia.vercel.app/assets/preview.png">
+    <meta property="og:image:alt" content="Devansh Sarwadia's retro portfolio">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Devansh Sarwadia | Software Developer">
+    <meta name="twitter:description" content="Python backends, APIs, and software implementation.">
+    <meta name="twitter:image" content="https://devanshsarwadia.vercel.app/assets/preview.png">
+    <link rel="icon" href="assets/icons/computer-3.png" type="image/png">
+    <link rel="stylesheet" href="assets/portfolio.css">
+    <script src="assets/portfolio.js" defer></script>
 </head>
-<body class="bg-cloud">
-
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-light navbar-95">
-    <a class="navbar-brand" href="#home">
-        <img src="assets/icons/computer-3.png" alt=""> Devansh.exe
-    </a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNavDropdown">
-        <ul class="navbar-nav ml-auto">
-            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-            <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
-            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-    </div>
-</nav>
-
-<!-- Hero -->
-<div class="container" id="home">
-    <div class="card hero-window my-4">
-        <div class="card-header window-titlebar">
-            <h4 class="my-0"><img src="assets/icons/computer-3.png" class="icon-16" alt=""> System Properties - Devansh</h4>
-            <div class="window-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+<body id="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="topbar" aria-label="Main navigation">
+        <a class="brand" href="#home"><img src="assets/icons/computer-3.png" width="28" height="28" alt=""> Devansh.exe</a>
+        <div class="nav-links">
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#about">About</a>
+            <a href="resume.html">Resume</a>
+            <a href="#contact">Contact</a>
         </div>
-        <div class="card-body">
-            <div class="row align-items-center">
-                <div class="col-sm-2 text-center mb-3 mb-sm-0">
-                    <img src="assets/icons/computer-3.png" class="hero-computer" alt="Windows computer">
-                </div>
-                <div class="col-sm-10">
-                    <p class="mb-1 text-muted">Registered to:</p>
-                    <h1 class="hero-name">Devansh Sarwadia</h1>
-                    <p class="hero-role mb-2">Software Developer | Python Backend | REST APIs</p>
-                    <p class="mb-0">Building database-backed applications, secure workflows, and reliable third-party integrations.</p>
-                </div>
-            </div>
-            <hr class="win95-rule">
-            <div class="hero-details">
-                <span><img src="assets/icons/laptop_small-0.png" class="icon-16-4" alt=""> Indore, Madhya Pradesh</span>
-                <a href="mailto:sarwadiadevansh@gmail.com"><img src="assets/icons/envelope_closed-1.png" class="icon-16-4" alt=""> sarwadiadevansh@gmail.com</a>
-                <a href="tel:+919754647257"><img src="assets/icons/world_phonereceiver.png" class="icon-16-4" alt=""> +91 97546 47257</a>
-            </div>
-            <div class="hero-actions mt-3 text-right">
-                <a href="#projects" class="btn btn-secondary"><img src="assets/icons/directory_open_file_mydocs-4.png" class="icon-16" alt=""> Projects</a>
-                <a href="resume.html" class="btn btn-secondary"><img src="assets/icons/notepad_file-0.png" class="icon-16" alt=""> Resume</a>
-                <a href="#contact" class="btn btn-primary"><img src="assets/icons/envelope_closed-1.png" class="icon-16" alt=""> Contact</a>
-            </div>
-        </div>
-        <div class="window-status"><span>Ready</span><span>Open to entry-level software and implementation roles</span></div>
-    </div>
-</div>
+    </nav>
 
-<!-- About -->
-<div class="container" id="about">
-    <div class="row mb-5 align-items-center">
-        <div class="col-md-6 text-center py-3">
-            <img src="assets/macbook-mockup.png" class="img-fluid" alt="Devansh Sarwadia portfolio">
-        </div>
-        <div class="col-md-6 my-auto">
-            <div class="card">
-                <div class="card-header icon">
-                    <h4 class="my-0 font-weight-normal"><img src="assets/icons/note-0.png" alt=""> About Me</h4>
-                </div>
-                <div class="card-body">
-                    <p>B.Tech Computer Science &amp; Information Technology graduate (2026) with hands-on experience in backend and web application development using Python, Flask, FastAPI, JavaScript, SQL, and PostgreSQL.</p>
-                    <p>I build and test REST APIs, authentication, database-backed workflows, and third-party integrations. I enjoy translating requirements into practical features, troubleshooting application issues, and collaborating in Agile teams.</p>
-                    <div class="btn-group btn-block flex-wrap" role="group">
-                        <a href="mailto:sarwadiadevansh@gmail.com" class="btn btn-secondary mb-1">
-                            <img src="assets/icons/envelope_closed-1.png" class="icon-16" alt=""> Email
-                        </a>
-                        <a href="resume.html" class="btn btn-secondary mb-1">
-                            <img src="assets/icons/notepad_file-0.png" class="icon-16" alt=""> Resume
-                        </a>
-                        <a href="https://www.linkedin.com/in/devansh-sarwadia/" target="_blank" rel="noopener" class="btn btn-secondary mb-1">
-                            <img src="assets/icons/world_network_directories-1.png" class="icon-16" alt=""> LinkedIn
-                        </a>
-                        <a href="https://github.com/HYPERIONDS" target="_blank" rel="noopener" class="btn btn-secondary mb-1">
-                            <img src="assets/icons/directory_folder_options-5.png" class="icon-16" alt=""> GitHub
-                        </a>
+    <aside class="desktop-shortcuts" aria-label="Desktop shortcuts">
+        <a href="#home"><img src="assets/icons/computer-3.png" alt=""><span>My Computer</span></a>
+        <a href="#projects"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""><span>My Projects</span></a>
+        <a href="resume.html"><img src="assets/icons/notepad_file-0.png" alt=""><span>Resume.pdf</span></a>
+        <a href="https://github.com/HYPERIONDS" target="_blank" rel="noopener"><img src="assets/icons/world_network_directories-1.png" alt=""><span>GitHub</span></a>
+        <a href="#contact"><img src="assets/icons/envelope_closed-1.png" alt=""><span>Inbox</span></a>
+    </aside>
+
+    <main id="main" class="desktop">
+        <div class="desktop-caption"><span>PERSONAL DESKTOP / 2026</span><span>Indore, India <span aria-hidden="true">↗</span></span></div>
+        <section class="hero-grid" aria-label="Introduction">
+            <div class="window welcome-window">
+                <div class="titlebar"><span><img src="assets/icons/notepad-0.png" alt=""> Welcome.txt — Notepad</span><span class="window-mark" aria-hidden="true">▣</span></div>
+                <div class="window-menubar"><a href="#about">Profile</a><a href="#projects">Selected work</a><a href="resume.html">Resume</a></div>
+                <div class="welcome-content">
+                    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> OPEN TO SOFTWARE &amp; IMPLEMENTATION ROLES</p>
+                    <h1>Devansh<br>Sarwadia<span class="cursor" aria-hidden="true">_</span></h1>
+                    <p class="hero-role">Python backends.<br>Thoughtful integrations.</p>
+                    <p class="hero-description">I build Python backends, secure APIs, and integrations that turn real requirements into working software.</p>
+                    <div class="button-row">
+                        <a class="button primary" href="#projects"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""> Explore my projects <span aria-hidden="true">→</span></a>
+                        <a class="button" href="assets/Devansh_Sarwadia_Resume.pdf?v=20260907" download="Devansh_Sarwadia_Resume.pdf"><img src="assets/icons/floppy_drive_3_5-0.png" alt=""> Download resume</a>
                     </div>
                 </div>
+                <div class="statusbar"><span>Python · FastAPI · PostgreSQL</span><span>Ready to build</span></div>
             </div>
-        </div>
-    </div>
-</div>
+            <div class="hero-side">
+                <figure class="portrait">
+                    <img src="assets/macbook-mockup.png" alt="Devansh Sarwadia, pictured in a retro Paint window" width="993" height="750" fetchpriority="high">
+                    <figcaption>A little about the person behind the code.</figcaption>
+                </figure>
+                <div class="sticky-note"><p class="note-label">A NOTE FROM ME</p><p>Serious about the backend.<br>A little nostalgic about the interface.</p><a href="#about">Get to know me <span aria-hidden="true">↗</span></a></div>
+            </div>
+        </section>
 
-<!-- Experience -->
-<div class="container" id="experience">
-    <div class="card mb-5">
-        <div class="card-header">
-            <h4 class="my-0 font-weight-normal"><img src="assets/icons/briefcase-0.png" class="icon-16" alt=""> Experience</h4>
-        </div>
-        <div class="card-body">
-            <h5>Python Developer Intern &mdash; Techvalens</h5>
-            <p class="text-muted mb-3"><img src="assets/icons/calendar-0.png" class="icon-16-4" alt=""> June 2025 &ndash; September 2025</p>
-            <ul>
-                <li>Developed a full-stack Expense Management System with Flask and PostgreSQL, delivering 15+ REST API endpoints through biweekly Agile sprints.</li>
-                <li>Secured protected application workflows using JWT-based authentication.</li>
-                <li>Optimized PostgreSQL queries, reducing average query execution time by 30%.</li>
-                <li>Executed 40+ Postman test cases and administered 6+ PostgreSQL tables in pgAdmin.</li>
-                <li>Built 4+ Matplotlib dashboards for spending, monthly trends, and budget-versus-actual analysis.</li>
-            </ul>
-        </div>
-    </div>
-</div>
-
-<!-- Projects -->
-<div class="container" id="projects">
-    <div class="card mb-4">
-        <div class="card-header">
-            <h4 class="my-0 font-weight-normal"><img src="assets/icons/directory_open_file_mydocs-4.png" class="icon-16" alt=""> Projects</h4>
-        </div>
-    </div>
-    <div class="card-deck mb-5 text-left">
-        <div class="card project-card mb-4">
-            <div class="card-header">
-                <h4 class="my-0 font-weight-normal">SeatSync</h4>
-            </div>
-            <div class="card-body">
-                <p><strong>FastAPI &middot; React/TypeScript &middot; PostgreSQL &middot; Redis &middot; Docker Compose</strong></p>
-                <ul class="mt-3 mb-4">
-                    <li>Delivered 21 REST API endpoints for event, seat, and booking workflows.</li>
-                    <li>Implemented JWT authentication and role-based access for customer, organizer, and admin.</li>
-                    <li>Used Redis seat holds and PostgreSQL constraints to prevent duplicate reservations.</li>
-                    <li>Testing with 50 simultaneous booking requests produced 0 duplicate confirmed bookings.</li>
-                </ul>
-                <a href="https://github.com/HYPERIONDS/SeatSync" target="_blank" rel="noopener" class="btn btn-lg btn-block btn-primary">
-                    <img src="assets/icons/directory_folder_options-5.png" class="icon-16" alt=""> View on GitHub
-                </a>
-            </div>
-        </div>
-        <div class="card project-card mb-4">
-            <div class="card-header">
-                <h4 class="my-0 font-weight-normal">Multilingual Media Platform</h4>
-            </div>
-            <div class="card-body">
-                <p><strong>Python &middot; Flask &middot; Gemini API &middot; ElevenLabs API</strong></p>
-                <ul class="mt-3 mb-4">
-                    <li>Developed automated multilingual dubbing workflows supporting 10+ languages.</li>
-                    <li>Integrated translation, summarization, speech-to-text, and text-to-speech services.</li>
-                    <li>Maintained a 92% API request success rate under standard third-party rate limits.</li>
-                    <li>Executed 25+ Postman test cases to validate integration reliability and data flow.</li>
-                </ul>
-                <a href="https://github.com/HYPERIONDS/Translation-AI" target="_blank" rel="noopener" class="btn btn-lg btn-block btn-primary">
-                    <img src="assets/icons/directory_folder_options-5.png" class="icon-16" alt=""> View on GitHub
-                </a>
-            </div>
-        </div>
-        <div class="card mb-4">
-            <div class="card-header">
-                <h4 class="my-0 font-weight-normal">More on GitHub</h4>
-            </div>
-            <div class="card-body">
-                <ul class="mt-3 mb-4">
-                    <li><a href="https://github.com/HYPERIONDS/Travel-planner-AI" target="_blank" rel="noopener">AI Travel Planner</a> &mdash; Django REST, MongoDB, Firebase Auth, and multi-agent AI</li>
-                    <li><a href="https://github.com/HYPERIONDS/Pharmacy-management" target="_blank" rel="noopener">Pharmacy Management System</a> &mdash; Django dispensing and inventory workflows for multiple user roles</li>
-                    <li><a href="https://github.com/HYPERIONDS/portfolio" target="_blank" rel="noopener">Windows 95 Portfolio</a> &mdash; Bootstrap portfolio with an interactive retro desktop interface</li>
-                </ul>
-                <a href="https://github.com/HYPERIONDS" target="_blank" rel="noopener" class="btn btn-lg btn-block btn-outline-primary">
-                    <img src="assets/icons/search_web-1.png" class="icon-16" alt=""> All Repositories
-                </a>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- Skills -->
-<div class="container" id="skills">
-    <div class="card mb-5">
-        <div class="card-header">
-            <h4 class="my-0 font-weight-normal"><img src="assets/icons/chip_ramdrive-3.png" class="icon-16" alt=""> Skills</h4>
-        </div>
-        <div class="card-body">
-            <div class="row skill-list">
-                <div class="col-md-6">
-                    <p><strong>Languages</strong><br>Python, SQL, JavaScript</p>
-                    <p><strong>Backend &amp; Web</strong><br>FastAPI, Flask, Django, REST APIs, HTML, CSS, Bootstrap, SQLAlchemy</p>
-                    <p><strong>Databases &amp; Integrations</strong><br>PostgreSQL, Redis, MySQL, MongoDB, RDBMS/NoSQL, third-party APIs, query optimization</p>
-                </div>
-                <div class="col-md-6">
-                    <p><strong>Cloud, DevOps &amp; Tools</strong><br>AWS basics, Docker, Docker Compose, Vercel, CI/CD, Git, GitHub, Postman, pgAdmin, VS Code</p>
-                    <p><strong>Testing, Support &amp; Security</strong><br>Pytest, API testing, debugging, deployment workflows, JWT, RBAC, security fundamentals</p>
-                    <p><strong>Core Competencies</strong><br>Data Structures &amp; Algorithms, OOP, DBMS, SDLC, Agile, system design fundamentals</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- Education & Leadership -->
-<div class="container" id="education">
-    <div class="row mb-5">
-        <div class="col-md-6">
-            <div class="card mb-4">
-                <div class="card-header">
-                    <h4 class="my-0 font-weight-normal"><img src="assets/icons/help_book_cool-1.png" class="icon-16" alt=""> Education</h4>
-                </div>
-                <div class="card-body">
-                    <h5>B.Tech &mdash; Computer Science &amp; Information Technology</h5>
-                    <p class="text-muted">IPS Academy Indore, Institute of Engineering and Science (RGPV) &middot; 2022&ndash;2026</p>
-                    <p>CGPA: 6.8/10</p>
-                    <hr>
-                    <h5>CBSE &mdash; PCM with Computer Science</h5>
-                    <p class="text-muted">St. Paul Higher Secondary School &middot; 2008&ndash;2022</p>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <h4 class="my-0 font-weight-normal"><img src="assets/icons/certificate-0.png" class="icon-16" alt=""> Certifications</h4>
-                </div>
-                <div class="card-body">
-                    <ul class="mb-0">
-                        <li>Career Essentials in Generative AI &mdash; Microsoft &amp; LinkedIn</li>
-                        <li>Docker Foundations Professional Certificate &mdash; Docker, Inc.</li>
-                        <li>RDBMS PostgreSQL Training &mdash; IIT Bombay (Spoken Tutorial)</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <div class="col-md-6">
-            <div class="card mb-4">
-                <div class="card-header">
-                    <h4 class="my-0 font-weight-normal"><img src="assets/icons/users-1.png" class="icon-16" alt=""> Leadership</h4>
-                </div>
-                <div class="card-body">
-                    <h5>President &mdash; IPS IES Tech Club</h5>
-                    <ul>
-                        <li>Led a 2,000+ member tech community.</li>
-                        <li>Organized 50+ technical workshops and coding events.</li>
-                        <li>Mentored a cross-functional team of 50+ members.</li>
-                    </ul>
-                    <h5>Executive Head &mdash; TEDxIPSA Indore</h5>
-                    <ul class="mb-0">
-                        <li>Directed 2 TEDx events with 300+ attendees each.</li>
-                        <li>Managed speaker relations, stage operations, and 40+ volunteers.</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <h4 class="my-0 font-weight-normal"><img src="assets/icons/world_star-0.png" class="icon-16" alt=""> Achievements</h4>
-                </div>
-                <div class="card-body">
-                    <ul class="mb-0">
-                        <li><strong>Best Coordinator of the Year (2026)</strong> &mdash; selected from 1,000+ students.</li>
-                        <li>Directed HackSangam Mini Hackathon and 10+ technical workshops for 300+ combined participants.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- Winamp + Fun -->
-<div class="container">
-    <div class="row mb-5">
-        <div class="col-md-6 my-auto">
-            <div class="card mb-4">
-                <div class="card-header">
-                    <h4 class="my-0 font-weight-normal"><img src="assets/icons/media_player-0.png" class="icon-16" alt=""> While you browse...</h4>
-                </div>
-                <div class="card-body">
-                    <p>Welcome to my retro-styled portfolio, built with <a href="https://github.com/HYPERIONDS/portfolio" target="_blank" rel="noopener">Win95.css</a>. Feel free to play some tunes in Winamp on the right!</p>
-                    <p class="mb-0"><img src="assets/icons/help_book_cool-1.png" class="icon-16-4" alt=""> </p>
-                </div>
-            </div>
-        </div>
-        <div class="col-md-6 text-center">
-            <div id="app" style="min-height: 400px"></div>
-        </div>
-    </div>
-</div>
-
-<!-- Contact -->
-<div class="container" id="contact">
-    <div class="card mb-5">
-        <div class="card-header">
-            <h4 class="my-0 font-weight-normal"><img src="assets/icons/envelope_closed-1.png" class="icon-16" alt=""> Get In Touch</h4>
-        </div>
-        <div class="card-body">
-            <form action="mailto:sarwadiadevansh@gmail.com" method="post" enctype="text/plain">
-                <div class="form-group row">
-                    <label for="contactEmail" class="col-sm-2 col-form-label"><img src="assets/icons/envelope_closed-1.png" class="icon-16-4" alt=""> Your email:</label>
-                    <div class="col-sm-10">
-                        <input type="email" class="form-95" id="contactEmail" name="email" required>
+        <section id="projects" class="window projects-window" aria-labelledby="projects-heading">
+            <div class="titlebar"><h2 id="projects-heading"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""> My Projects</h2><span class="window-mark" aria-hidden="true">▣</span></div>
+            <div class="explorer-address"><span>Address</span><div><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""> C:\Devansh\Selected Work</div><span aria-hidden="true">▾</span></div>
+            <div class="section-intro"><div><p class="eyebrow">BUILT, TESTED, EXPLAINED.</p><h3>Small details. Real engineering.</h3></div><p>Two projects that show how I approach<br class="desktop-only"> reliability, integration, and the edge cases.</p></div>
+            <div class="project-grid">
+                <article class="project">
+                    <div class="project-preview booking-preview" aria-label="SeatSync concurrency test results">
+                        <div class="preview-label"><span>seatsync / concurrency_test.log</span><span class="test-passed">PASSED</span></div>
+                        <div class="booking-result"><strong>50<span>simultaneous customers</span></strong><span class="flow-arrow" aria-hidden="true">→</span><strong class="result-one">1<span>confirmed booking</span></strong></div>
+                        <div class="test-summary"><span>49 correctly rejected</span><span>0 failures</span></div>
                     </div>
-                </div>
-                <div class="form-group row">
-                    <label for="contactName" class="col-sm-2 col-form-label"><img src="assets/icons/user_world-0.png" class="icon-16-4" alt=""> Your name:</label>
-                    <div class="col-sm-10">
-                        <input type="text" class="form-95" id="contactName" name="name" required>
+                    <div class="project-content"><p class="project-category">01 / BACKEND &amp; FULL-STACK</p><h3>SeatSync</h3><p class="project-subtitle">One seat. One winner. Even under pressure.</p><p>A concurrent ticket-booking platform with 21 REST endpoints across customer, organizer, and admin workflows.</p>
+                        <ul class="feature-list"><li>Atomic Redis Lua holds and PostgreSQL constraints prevent double bookings.</li><li>Idempotent payment flows, JWT rotation, Argon2, and role-based access protect the lifecycle.</li><li>Celery retries, audit logs, and Pytest/Locust tests cover failure and data-isolation paths.</li></ul>
+                        <div class="tags" aria-label="SeatSync technologies"><span>FastAPI</span><span>React / TypeScript</span><span>PostgreSQL</span><span>Redis</span><span>Celery</span><span>Docker</span></div>
+                        <a class="button project-link" href="https://github.com/HYPERIONDS/SeatSync" target="_blank" rel="noopener">Explore SeatSync <span aria-hidden="true">↗</span></a>
                     </div>
-                </div>
-                <div class="form-group">
-                    <label for="contactMessage">Message:</label>
-                    <textarea class="form-95" id="contactMessage" name="message" rows="4" required></textarea>
-                </div>
-                <div class="form-group row">
-                    <div class="col-sm-10">
-                        <button type="submit" class="btn btn-primary"><img src="assets/icons/envelope_closed-1.png" class="icon-16" alt=""> Send Message</button>
+                </article>
+                <article class="project">
+                    <div class="project-preview media-preview" aria-label="Multilingual Media Platform workflow">
+                        <div class="preview-label"><span>media_pipeline.exe</span><span>10+ LANGUAGES</span></div>
+                        <div class="media-flow"><span><img src="assets/icons/media_player-0.png" alt="">Source</span><b aria-hidden="true">→</b><span><img src="assets/icons/world_network_directories-1.png" alt="">Translate</span><b aria-hidden="true">→</b><span><img src="assets/icons/loudspeaker_wave-1.png" alt="">Dub</span></div>
+                        <div class="test-summary"><span>92% API success rate*</span><span>25+ test cases</span></div>
                     </div>
+                    <div class="project-content"><p class="project-category">02 / AI &amp; API INTEGRATION</p><h3>Multilingual Media Platform</h3><p class="project-subtitle">Helping content travel across languages.</p><p>An automated media workflow that brings translation, summarization, speech recognition, and dubbing together.</p>
+                        <ul class="feature-list"><li>Integrates Gemini and ElevenLabs APIs through a Python/Flask backend.</li><li>Supports dubbing across 10+ languages using automated backend workflows.</li><li>25+ Postman tests validate reliability and data flow across external services.</li></ul>
+                        <div class="tags" aria-label="Media platform technologies"><span>Python</span><span>Flask</span><span>Gemini API</span><span>ElevenLabs API</span></div>
+                        <a class="button project-link" href="https://github.com/HYPERIONDS/Translation-AI" target="_blank" rel="noopener">Explore the media platform <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </div>
+            <p class="project-footnote">*Under standard third-party rate limits. Test results and metrics are from my project evaluations.</p>
+            <div class="more-projects"><p>Also in this folder</p><div class="repository-grid">
+                <a href="https://github.com/HYPERIONDS/Travel-planner-AI" target="_blank" rel="noopener"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""><span><strong>AI Travel Planner</strong><small>Travel planning &amp; AI workflows</small></span><span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/HYPERIONDS/Pharmacy-management" target="_blank" rel="noopener"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""><span><strong>Pharmacy Management</strong><small>Inventory &amp; dispensing workflows</small></span><span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/HYPERIONDS/portfolio" target="_blank" rel="noopener"><img src="assets/icons/computer-3.png" alt=""><span><strong>Windows 95 Portfolio</strong><small>You're already here. View the source.</small></span><span aria-hidden="true">↗</span></a>
+            </div></div>
+            <div class="statusbar"><span>5 projects</span><a href="https://github.com/HYPERIONDS" target="_blank" rel="noopener">View all repositories ↗</a></div>
+        </section>
+
+        <section id="experience" class="window" aria-labelledby="experience-heading">
+            <div class="titlebar"><h2 id="experience-heading"><img src="assets/icons/briefcase-0.png" alt=""> Experience.doc</h2><span class="window-mark" aria-hidden="true">▣</span></div>
+            <div class="experience-layout">
+                <div class="experience-heading"><p class="eyebrow">PUTTING IT INTO PRACTICE</p><h3>Techvalens</h3><p>Python Developer Intern</p><p class="muted">June – September 2025<br>Indore, India</p><div class="tags"><span>Flask</span><span>PostgreSQL</span><span>Agile</span></div></div>
+                <div><p class="experience-lead">From expense-management requirements to a tested, working application.</p>
+                    <div class="metric-grid"><div><strong>15+</strong><span>REST API endpoints</span></div><div><strong>30%</strong><span>faster SQL queries</span></div><div><strong>40+</strong><span>Postman test cases</span></div></div>
+                    <ul class="feature-list"><li>Translated income, expense, and category requirements into application workflows through biweekly sprints.</li><li>Secured user access with JWT authentication and troubleshot endpoint behavior across 6+ database tables.</li><li>Built 4+ Matplotlib dashboards for category spending, monthly trends, and budget-versus-actual analysis.</li></ul>
                 </div>
-            </form>
+            </div>
+        </section>
+
+        <div class="about-grid">
+            <section id="about" class="window" aria-labelledby="about-heading">
+                <div class="titlebar"><h2 id="about-heading"><img src="assets/icons/computer-3.png" alt=""> System Properties</h2><span class="window-mark" aria-hidden="true">▣</span></div>
+                <div class="panel-body"><p class="eyebrow">A BIT ABOUT ME</p><h3>Curious about how<br>the pieces fit together.</h3>
+                    <p>I'm a 2026 Computer Science &amp; Information Technology graduate based in Indore. I enjoy the work behind the interface: APIs, databases, secure workflows, and the integrations that connect them.</p>
+                    <p>I'm interested in software development and implementation roles where I can turn functional requirements into practical features, troubleshoot issues, and help people get software working for them.</p>
+                    <p>Beyond code, I've led student communities and coordinated events—experience that taught me to communicate, collaborate, and follow through.</p>
+                    <div class="profile-facts"><span>Based in <strong>Indore, India</strong></span><span>Focus <strong>Backend &amp; implementation</strong></span></div>
+                    <a class="text-link" href="https://www.linkedin.com/in/devansh-sarwadia/" target="_blank" rel="noopener">Find me on LinkedIn ↗</a>
+                </div>
+            </section>
+            <section id="skills" class="window" aria-labelledby="skills-heading">
+                <div class="titlebar"><h2 id="skills-heading"><img src="assets/icons/chip_ramdrive-3.png" alt=""> Developer Toolkit</h2><span class="window-mark" aria-hidden="true">▣</span></div>
+                <div class="toolkit">
+                    <div><h3>Languages &amp; web</h3><p>Python · SQL · JavaScript · HTML · CSS · Bootstrap</p></div>
+                    <div><h3>Backend &amp; integrations</h3><p>FastAPI · Flask · Django · REST APIs · SQLAlchemy · Third-party APIs</p></div>
+                    <div><h3>Data &amp; background jobs</h3><p>PostgreSQL · Redis · MongoDB · MySQL · Celery · Alembic</p></div>
+                    <div><h3>Testing &amp; security</h3><p>Pytest · Locust · Postman · JWT · RBAC · Argon2 · Debugging</p></div>
+                    <div><h3>Delivery &amp; tools</h3><p>Docker · Docker Compose · Git · GitHub · CI/CD · Vercel · pgAdmin · VS Code · AWS basics</p></div>
+                    <div><h3>Foundations</h3><p>Data structures &amp; algorithms · OOP · DBMS · SDLC · Agile · System design fundamentals</p></div>
+                </div>
+            </section>
         </div>
+
+        <section id="education" class="window" aria-labelledby="background-heading">
+            <div class="titlebar"><h2 id="background-heading"><img src="assets/icons/help_book_cool-1.png" alt=""> Beyond the Code</h2><span class="window-mark" aria-hidden="true">▣</span></div>
+            <div class="background-grid">
+                <div><p class="eyebrow">01 / EDUCATION</p><h3>B.Tech, CS &amp; IT</h3><p>IPS Academy Indore<br>Institute of Engineering &amp; Science, RGPV</p><p class="detail-line">2022–2026 · CGPA 6.77/10</p><hr><p><strong>St. Paul's Higher Secondary School</strong><br>CBSE · PCM with Computer Science</p><p class="detail-line">2008–2022 · Indore</p></div>
+                <div><p class="eyebrow">02 / LEADERSHIP</p><h3>Building communities, too.</h3><p><strong>President · IPS IES Tech Club</strong><br>Led a 2,000+ member community, coordinated 50+ team members, and organized 50+ workshops and coding events.</p><p><strong>Executive Head · TEDxIPSA</strong><br>Directed two 300+ attendee events with a 40+ volunteer team, managing speakers and stage operations.</p></div>
+                <div><p class="eyebrow">03 / RECOGNITION</p><h3>Learning &amp; showing up.</h3><p><strong>Best Coordinator of the Year, 2026</strong><br>Selected from 1,000+ students.</p><p>Directed HackSangam and 10+ workshops for 300+ participants.</p><details class="certifications"><summary>View 3 certifications</summary><ul><li>Docker Foundations Professional Certificate · Docker, Inc.</li><li>RDBMS PostgreSQL Training · IIT Bombay</li><li>Career Essentials in Generative AI · Microsoft &amp; LinkedIn</li></ul></details></div>
+            </div>
+        </section>
+
+        <section id="contact" class="window contact-window" aria-labelledby="contact-heading">
+            <div class="titlebar"><h2 id="contact-heading"><img src="assets/icons/envelope_closed-1.png" alt=""> New Message</h2><span class="window-mark" aria-hidden="true">▣</span></div>
+            <div class="contact-body"><div><p class="eyebrow">LET'S CONNECT</p><h3>Have something<br>we could build together?</h3><p>For software roles, implementation opportunities,<br class="desktop-only"> or a conversation about a project—my inbox is open.</p></div><div class="contact-actions"><span class="contact-label">To: Devansh Sarwadia</span><a class="email-address" href="mailto:sarwadiadevansh@gmail.com">sarwadiadevansh@gmail.com</a><div class="button-row"><a class="button primary" href="mailto:sarwadiadevansh@gmail.com"><img src="assets/icons/envelope_closed-1.png" alt=""> Write an email ↗</a><button class="button" type="button" id="copy-email">Copy address</button></div><div class="social-links"><a href="https://www.linkedin.com/in/devansh-sarwadia/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/HYPERIONDS" target="_blank" rel="noopener">GitHub ↗</a><a href="tel:+919754647257">+91 97546 47257</a></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p></div></div>
+            <div class="statusbar"><span>Open to entry-level opportunities</span><span>Let's make it work.</span></div>
+        </section>
+        <div class="desktop-footer"><span>Made by Devansh. Inspired by Windows 95.</span><a href="#home">Back to top ↑</a></div>
+    </main>
+
+    <div id="start-menu" class="start-menu window" hidden>
+        <div class="start-banner" aria-hidden="true">Devansh<span>95</span></div><nav aria-label="Start menu"><a href="#home"><img src="assets/icons/computer-3.png" alt=""> My Computer</a><a href="#projects"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""> Projects</a><a href="resume.html"><img src="assets/icons/notepad_file-0.png" alt=""> Resume</a><a href="#skills"><img src="assets/icons/chip_ramdrive-3.png" alt=""> Developer Toolkit</a><a href="#contact"><img src="assets/icons/envelope_closed-1.png" alt=""> Contact</a></nav>
     </div>
-</div>
-
-<div class="text-center mb-4">
-    <img src="assets/logo.png" alt="Win95.css">
-</div>
-
-<!-- Taskbar -->
-<footer class="taskbar">
-    <div class="row" style="margin-right: 0px;">
-        <div class="col-8">
-            <a href="#home" class="btn start-button"><img src="assets/icons/computer-3.png" class="icon-16" alt=""> Start</a>
-            <a href="https://www.linkedin.com/in/devansh-sarwadia/" target="_blank" rel="noopener" class="btn start-button"><img src="assets/icons/users-1.png" class="icon-16" alt=""> LinkedIn</a>
-            <a href="https://github.com/HYPERIONDS" target="_blank" rel="noopener" class="btn start-button"><img src="assets/icons/directory_folder_options-5.png" class="icon-16" alt=""> GitHub</a>
-            <a href="mailto:sarwadiadevansh@gmail.com" class="btn start-button"><img src="assets/icons/envelope_closed-1.png" class="icon-16" alt=""> Email</a>
-        </div>
-        <div class="col-4 time" id="taskbar-clock">Devansh Sarwadia</div>
-    </div>
-</footer>
-
-<script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/webamp@1.4.0/built/webamp.bundle.min.js"></script>
-<script>
-    const Webamp = window.Webamp;
-    new Webamp({
-        initialTracks: [{
-            metaData: {
-                artist: "Kevin MacLeod",
-                title: "Study and Relax"
-            },
-            url: "assets/Study-and-Relax.mp3",
-            duration: 223
-        }],
-    }).renderWhenReady(document.getElementById('app'));
-
-    function updateClock() {
-        const now = new Date();
-        const hours = now.getHours();
-        const minutes = String(now.getMinutes()).padStart(2, '0');
-        const ampm = hours >= 12 ? 'PM' : 'AM';
-        const h12 = hours % 12 || 12;
-        document.getElementById('taskbar-clock').textContent = h12 + ':' + minutes + ' ' + ampm;
-    }
-    updateClock();
-    setInterval(updateClock, 30000);
-</script>
+    <section id="music-panel" class="window music-panel" aria-labelledby="music-heading" hidden>
+        <div class="titlebar"><h2 id="music-heading"><img src="assets/icons/media_player-0.png" alt=""> Media Player</h2><button class="window-close" type="button" id="close-music" aria-label="Close music player">×</button></div>
+        <div class="music-content"><p class="music-track">Kevin MacLeod — Study and Relax</p><p>A little background music for your visit.</p><audio id="desktop-audio" controls preload="none" src="assets/Study-and-Relax.mp3">Your browser does not support audio playback.</audio><p class="muted">Press play when you're ready.</p></div>
+    </section>
+    <footer class="taskbar" aria-label="Desktop taskbar">
+        <button class="button start-button" type="button" id="start-button" aria-expanded="false" aria-controls="start-menu"><img src="assets/icons/computer-3.png" alt=""> Start</button><span class="taskbar-divider" aria-hidden="true"></span>
+        <a class="button task-button active" href="#home"><img src="assets/icons/notepad-0.png" alt=""> <span>Devansh — Portfolio</span></a><a class="button task-button resume-task" href="resume.html"><img src="assets/icons/notepad_file-0.png" alt=""> Resume</a>
+        <div class="system-tray"><button type="button" id="music-button" aria-label="Open music player" aria-expanded="false" aria-controls="music-panel"><img src="assets/icons/loudspeaker_wave-1.png" alt=""></button><time id="taskbar-clock" aria-label="Current local time">--:--</time></div>
+    </footer>
 </body>
 </html>
